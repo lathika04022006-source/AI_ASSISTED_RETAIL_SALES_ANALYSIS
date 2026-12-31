@@ -38,3 +38,4 @@ This project analyses retail sales data using Microsoft Power BI. An interactive
 
 ## Author
 Lathika Chandi
+
