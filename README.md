@@ -28,7 +28,8 @@ This project analyses retail sales data using Microsoft Power BI. An interactive
 - Region and Product Category slicers
 
   DASHBOARD SCREENSHOT
-  Screenshot 2026-12-31 191600.png
+![Uploading Screenshot 2026-12-31 191622.png…]()
+
   
 
 ## Business Insights
