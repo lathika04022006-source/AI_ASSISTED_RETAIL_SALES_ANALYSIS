@@ -27,8 +27,8 @@ This project analyses retail sales data using Microsoft Power BI. An interactive
 - Monthly Sales Line Chart
 - Region and Product Category slicers
 
-  DASHBOARD
-  Screenshot 2026-12-31 191622.png
+  DASHBOARD SCREENSHOT
+  Screenshot 2026-12-31 191600.png
   
 
 ## Business Insights
