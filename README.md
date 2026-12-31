@@ -27,6 +27,10 @@ This project analyses retail sales data using Microsoft Power BI. An interactive
 - Monthly Sales Line Chart
 - Region and Product Category slicers
 
+  DASHBOARD
+  Screenshot 2026-12-31 191622.png
+  
+
 ## Business Insights
 - Total sales are approximately 6.90 million.
 - Total profit is approximately 1.27 million.
